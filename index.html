@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For You ❤️</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="app">
+        <!-- Intro Screen -->
+        <section id="intro" class="screen active">
+            <div class="content">
+                <h1>Tracey🤩...Mamma..😘😘</h1>
+                <p>Kuna something nataka kukuambia....🥹🥹</p>
+                <button onclick="nextScreen('apology')">Continue</button>
+            </div>
+        </section>
+
+        <!-- Apology Screen -->
+        <section id="apology" class="screen">
+            <div class="content">
+                <h2>I'm Sorry.</h2>
+                <p>I've been thinking a lot about what happened ..mamma i'm sorry i was wrong at some point love ...najua the surprise went wrong mamma but i just wanted to see how happy ungekuwa and proud of us 🥹 ...nakupenda sana beb lk fr i'll rather stay and fix than leave darling </p>
+                <button onclick="nextScreen('interaction')">Continue</button>
+            </div>
+        </section>
+
+        <!-- Interaction Screen -->
+        <section id="interaction" class="screen">
+            <div class="content">
+                <h2>Would you be open to forgiving me?...plz🥹</h2>
+                <div class="button-group">
+                    <button id="yesBtn" onclick="finish('yes')">Yes</button>
+                    <button id="notYetBtn" onclick="handleNotYet()">Not yet</button>
+                </div>
+                <button id="moreTimeBtn" class="hidden" onclick="finish('moreTime')">I need more time</button>
+            </div>
+        </section>
+
+        <!-- Success Screen -->
+        <section id="success" class="screen">
+            <div class="content">
+                <h2>Thank you ❤️😍😍</h2>
+                <p>Mamma 😍 Asanti ....It means the world to me....I promise to do better and cherish us even more naturudi how we first loved eachother mpenzi </p>
+                <div class="success-photo-wrap">
+                    <img id="successPhoto" class="success-photo" src="assets/tracey.jpg" alt="Her photo">
+                </div>
+                <audio id="successSong" preload="auto">
+                    <source src="assets/huyu.mp3" type="audio/mpeg">
+                </audio>
+                <div class="hearts"></div>
+            </div>
+        </section>
+
+        <!-- Space Screen -->
+        <section id="space" class="screen">
+            <div class="content">
+                <h2>I understand.</h2>
+                <p>I respect your space completely. Take all the time you need. I'm here whenever you're ready to talk.</p>
+            </div>
+        </section>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
